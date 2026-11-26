@@ -1,0 +1,15 @@
+services:
+  evennia:
+    image: evennia/evennia:latest
+    container_name: hospital-mud
+    command: evennia start -l
+    ports:
+      - "4000:4000" # Telnet
+      - "4001:4001" # Webserver & Webclient
+      - "4002:4002" # WebSocket client
+    volumes:
+      - .:/usr/src/game
+    user: "1000:1000"
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
