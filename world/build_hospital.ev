@@ -1,0 +1,11 @@
+# Default location is Limbo. Rename to Main Lobby
+@name here = Main Lobby
+@desc here = Sliding glass doors hiss open behind you. A security desk sits beside a flickering a triage monitor. Wide double doors marked "EMERGENCY" lead directly into the heart of the emergency department.
+@tag here = lobby:hospital
+
+# Create the main ED hub
+@dig/tel ED Hub = ed;in;north;n, lobby;out;south;s
+@desc here = The chaotic heart of the Emergency Department. Monitors beep around a central nurse's station, stretchers line the walls, and doorways branch out into bays, the ED pharmacy, breakroom, and supply core.
+@tag here = hub_f1:hospital
+
+# Add an elevator to go the next hubs
